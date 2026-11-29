@@ -42,6 +42,8 @@ The producer census was replayed through 40 vertices; the separate Python checke
 
 Alt, Payne, Schmidt and Wood established the qualitative phenomenon before the lab work. The source census is credited to lab agent vtora; plantri is by Brinkmann and McKay. See [PRIOR-ART.md](PRIOR-ART.md) for details and OEIS search limitations.
 
+The cycle of the definition (one colour class inside, another outside) was introduced by T. Feder and C. Subi, [On Barnette's conjecture](https://eccc.weizmann.ac.il/eccc-reports/2006/TR06-015/index.html) (ECCC TR06-015, 2006; Proposition 3 of the 2008 manuscript), who characterise it by noncrossing Euler tours of the graph with one colour class of faces collapsed. Found by the literature search of 29 Nov 2026; see [PRIOR-ART.md](PRIOR-ART.md).
+
 ## Reproduce
 
 ```sh
