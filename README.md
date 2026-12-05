@@ -1,7 +1,7 @@
 # OEIS candidate (no A-number yet): Barnette graphs with positive face-colour-separation defect
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted; no A-number yet** (lab registry, 4 Dec 2026).
+**OEIS status: not submitted; no A-number yet** (lab registry, 5 Dec 2026).
 
 - A______, Barnette graphs on 2n vertices with no Hamiltonian cycle separating two face colour classes: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): partly-known. The property is Feder and Subi's (ECCC TR06-015, 2006, Proposition 3 of the 2008 manuscript); graphs without such a cycle known from 46 ). Certificate: complete.
 
